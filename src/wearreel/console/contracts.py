@@ -10,10 +10,10 @@ class Reply:
 
 
 NAMED_GET=frozenset({'summary','groups','reel','stock','mount-status','print-support','receipt','receipt-view','source-profile','pass-inspection','edge-inventory','print-usage','exposures','source-check','handover','mount-ledger','reel-dispatches','lamp-range','receipt-identity'})
-NAMED_POST=frozenset({'compare','support','reel-read','mount-read','claim','preview-claim','ack','assigned-pieces','splices','station-check','photometer','head-calibration','contrast'})
+NAMED_POST=frozenset({'compare','support','drift','reel-read','mount-read','claim','preview-claim','ack','assigned-pieces','splices','station-check','photometer','head-calibration','contrast'})
 SHELF_GET=frozenset({'state','material','deliveries-csv','desks','loads','acquisition-gaps','revision-index'})
-SHELF_POST=frozenset({'pass','dossier','print','mount','source-window','recipient-page','acquisition-contact','revision-delta','pending-dispatches','ack-summary'})
-WRITES=frozenset({'pass','dossier','print','mount','claim','ack'})
+SHELF_POST=frozenset({'pass','dossier','print','trial','mount','source-window','recipient-page','acquisition-contact','revision-delta','pending-dispatches','ack-summary'})
+WRITES=frozenset({'pass','dossier','print','trial','mount','claim','ack'})
 
 
 def routes():

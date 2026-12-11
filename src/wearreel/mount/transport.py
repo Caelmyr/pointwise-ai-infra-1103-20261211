@@ -30,7 +30,24 @@ def tape(reel, mount):
 
 
 def read_nominal(reel, mounted, span):
-    physical=tape(reel,mounted)
-    start=count(span[0],'from',0,len(physical))
-    end=count(span[1],'to',start+1,len(physical))
-    return Readout((start,end),(start,end),tuple(physical[start:end]))
+    """Read a window expressed in the original reel's native coordinates.
+
+    The physical window is where the head actually sits on the mounted tape;
+    the delivered values are restored to original piece order and direction,
+    so a reversed insertion hands the claimant the original gray sequence even
+    though the head traverses the strip backwards.
+    """
+    native_cells = len(reel['cells'])
+    start = count(span[0], 'from', 0, native_cells)
+    end = count(span[1], 'to', start + 1, native_cells)
+    orientation = mounted['orientation']
+    if orientation == 1:
+        physical_start = start + mounted['trim_front']
+        physical_end = end + mounted['trim_front']
+    else:
+        physical_start = native_cells - end - mounted['trim_front']
+        physical_end = native_cells - start - mounted['trim_front']
+    physical = tape(reel, mounted)
+    observed = tuple(physical[physical_start:physical_end])
+    values = observed[::-1] if orientation == -1 else observed
+    return Readout((start, end), (physical_start, physical_end), values)

@@ -10,7 +10,7 @@ from wearreel.mount.service import (exposure_scan, head_calibration, lamp_range,
 from wearreel.reel.service import edge_inventory, print_usage, splice_inspection, stock_report, strip_sample
 from wearreel.store.service import Vault, record_for, revision_delta, revision_index
 
-from .actions import UPDATES,inspect_claim,model_pass,on_mount,pass_pair
+from .actions import UPDATES,drift_view,inspect_claim,model_pass,on_mount,pass_pair
 
 
 def _summary(snapshot,name,action):
@@ -69,6 +69,7 @@ def get_view(snapshot,operation,name,payload):
         'groups':lambda:_summary(snapshot,name,group_sheets),
         'compare':lambda:_comparison(snapshot,name,payload,'compare'),
         'support':lambda:_comparison(snapshot,name,payload,'support'),
+        'drift':lambda:drift_view(snapshot,name,payload),
         'material':lambda:material(read_shelf(snapshot['shelf'])),
         'source-window':lambda:source_window(read_shelf(snapshot['shelf']),payload),
         'recipient-page':lambda:recipient_page(snapshot,payload),
