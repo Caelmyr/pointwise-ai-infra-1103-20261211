@@ -1,0 +1,30 @@
+{
+  "id": "mixed",
+  "model": "model-mixed",
+  "assignments": [
+    {
+      "piece": "edge-a",
+      "group": "p6"
+    },
+    {
+      "piece": "edge-b",
+      "group": "p3"
+    },
+    {
+      "piece": "edge-c",
+      "group": "p8"
+    },
+    {
+      "piece": "edge-d",
+      "group": "p3"
+    },
+    {
+      "piece": "edge-e",
+      "group": "p8"
+    },
+    {
+      "piece": "edge-f",
+      "group": "p6"
+    }
+  ]
+}

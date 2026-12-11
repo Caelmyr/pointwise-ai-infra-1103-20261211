@@ -1,0 +1,30 @@
+{
+  "id": "prior",
+  "model": "model-prior",
+  "assignments": [
+    {
+      "piece": "edge-a",
+      "group": "g1"
+    },
+    {
+      "piece": "edge-b",
+      "group": "g2"
+    },
+    {
+      "piece": "edge-c",
+      "group": "g3"
+    },
+    {
+      "piece": "edge-d",
+      "group": "g1"
+    },
+    {
+      "piece": "edge-e",
+      "group": "g2"
+    },
+    {
+      "piece": "edge-f",
+      "group": "g3"
+    }
+  ]
+}

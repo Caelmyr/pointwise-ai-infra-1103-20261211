@@ -1,0 +1,30 @@
+{
+  "id": "stable",
+  "model": "model-stable",
+  "assignments": [
+    {
+      "piece": "edge-a",
+      "group": "p6"
+    },
+    {
+      "piece": "edge-b",
+      "group": "p3"
+    },
+    {
+      "piece": "edge-c",
+      "group": "p8"
+    },
+    {
+      "piece": "edge-d",
+      "group": "p6"
+    },
+    {
+      "piece": "edge-e",
+      "group": "p3"
+    },
+    {
+      "piece": "edge-f",
+      "group": "p8"
+    }
+  ]
+}

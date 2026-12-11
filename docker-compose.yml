@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:22503:22503"
+    volumes:
+      - shelves:/state
+volumes:
+  shelves:

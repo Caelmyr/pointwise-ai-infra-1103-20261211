@@ -1,0 +1,17 @@
+{
+  "id": "manual",
+  "operator": "operator",
+  "stock": {
+    "leader": 2,
+    "trailer": 2,
+    "capacity": 16
+  },
+  "pieces": [
+    "edge-a",
+    "edge-b",
+    "edge-c",
+    "edge-d",
+    "edge-e",
+    "edge-f"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "rack",
+  "tool": "inset-3",
+  "pieces": [
+    {
+      "id": "edge-a",
+      "order": 0,
+      "stage": "edge",
+      "cells": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "edge-b",
+      "order": 1,
+      "stage": "edge",
+      "cells": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "edge-c",
+      "order": 2,
+      "stage": "edge",
+      "cells": [
+        35,
+        36
+      ]
+    },
+    {
+      "id": "edge-d",
+      "order": 3,
+      "stage": "edge",
+      "cells": [
+        45,
+        46
+      ]
+    },
+    {
+      "id": "edge-e",
+      "order": 4,
+      "stage": "edge",
+      "cells": [
+        55,
+        56
+      ]
+    },
+    {
+      "id": "edge-f",
+      "order": 5,
+      "stage": "edge",
+      "cells": [
+        65,
+        66
+      ]
+    }
+  ]
+}
